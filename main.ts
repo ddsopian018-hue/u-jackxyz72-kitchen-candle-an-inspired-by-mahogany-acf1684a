@@ -1,20 +1,20 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const recipe = `Frostline Mahogany — an inspired-by kitchen candle
-My original blend from the public notes only — rich mahogany, black teakwood, dark oak, frosted lavender.
+const recipe = `After-Wok Reset — mahogany teakwood kitchen candle (inspired-by, my own blend)
+Its job: erase last night's garlic-and-chili oil from the room, not perfume over it — dark woods first, frosted lavender last.
 
-Makes one 250 ml jar (75 mm across). Weigh 200 g soy container wax and 18 g fragrance (9% load): 7 g mahogany oil, 5 g black teakwood oil, 4 g dark oak oil, 2 g lavender oil. Wick: one tabbed ECO-10 cotton wick.
+One 300 ml amber jar, 80 mm wide. 220 g coconut-soy wax (70/30) + 22 g fragrance at 10% load: 8 g mahogany, 7 g black teakwood, 4 g dark oak, 3 g lavender. One crackling wooden wick, 13 mm wide, in a metal sustainer.
 
-1. Glue-dot the wick dead-centre in the clean jar; hold it upright with a clothespin across the rim.
-2. Melt wax in a heatproof jug in a pan of simmering water (never direct heat) to 75°C.
-3. Off heat, cool to 65°C, add all 18 g fragrance, stir slowly 2 minutes so it binds.
-4. At 57–60°C pour slowly into the jar (218 g total), re-centre wick, leave undisturbed 24 hours.
-5. Trim wick to 5 mm. Cure 10–14 days before lighting; soy needs it for throw.
+1. Warm the jar to 40°C; fix the wick dead-centre, kept vertical by a clothespin bridge.
+2. Melt wax in a bain-marie to 80°C; never pass 85°C or the woods turn ashy.
+3. Cool to 68°C, stir in all fragrance for 90 seconds, scraping the jug walls.
+4. Pour at 60°C in one slow spiral (242 g total); tap the jar 10 times to release bubbles. Set 24 hours untouched.
+5. Trim wood to 3 mm above the wax. Cure 7 days; first burn 2 hours, out to the glass edge.
 
-Safety: burn on a heatproof surface away from drafts, never unattended, max 4 hours; stop with 10 mm wax left.`;
+Use: light 20 minutes after cooking, burn 1–3 hours. Never unattended, draft-free, stop at 10 mm wax.`;
 
-/* 200 g wax + 18 g fragrance = 9% load, 218 g total fill for the 250 ml jar. */
+/* 220 g wax + 22 g fragrance = 10% load, 242 g total fill for the 300 ml jar. */
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, "entry.txt"), recipe, "utf8");
